@@ -4,7 +4,7 @@ This profile holds my independent projects in quantitative investment research, 
 
 ## Current Projects
 
-**Multi-agent investment research system** (in development)
+**[AI Investment Research System](https://github.com/jeffbustos/ai-investment-research-system)** (in development)
 
 A Python system that coordinates specialized AI agents to analyze stocks and ETFs, apply risk management rules, and log each decision for later evaluation. Backtesting and validation are ongoing, so there are no performance claims yet.
 

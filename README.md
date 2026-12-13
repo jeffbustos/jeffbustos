@@ -10,13 +10,13 @@ A Python system that coordinates specialized AI agents to analyze stocks and ETF
 
 ## Personal Technology Projects
 
-**Fire TV customization**
+**[Clean My Fire TV](https://github.com/jeffbustos/clean-my-firetv)**
 
 A full rework of a rooted Fire TV Stick 4K Max. I removed and tested over 100 preinstalled packages, which cut storage use from 83% to 63%. I set up and customized a third-party launcher and designed a custom live TV app (APK) for the device. AI assisted with scripting, debugging, and parts of the app code.
 
-**Echo Show custom launcher** (in progress)
+**[Clean My Echo Show](https://github.com/jeffbustos/clean-my-echo-show)** (in progress)
 
-An early-stage project to build a custom launcher for the Echo Show 5, using AI for research and development.
+I replaced the stock Fire OS on a first-generation Echo Show 5 with LineageOS, then built Space Black, a custom home screen and keyboard for its 960 × 480 display. It has been the Echo's home screen since November 2026, with builds published as GitHub releases. AI assisted with research, scripting and much of the launcher code.
 
 ## Areas of Focus
 
